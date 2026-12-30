@@ -1,0 +1,18 @@
+# Private: real lesson links. Never upload these files.
+Розклад_посилання.pdf
+PRIVATE_lesson_links.js
+
+# Any other file whose name starts with PRIVATE_, for example PRIVATE_export.json
+PRIVATE_*
+
+# Archives: a zip can hide a copy of the private files
+*.zip
+
+# Files with passwords and keys
+.env
+.env.*
+
+# Small service files that Windows and Mac make by themselves
+Thumbs.db
+desktop.ini
+.DS_Store
